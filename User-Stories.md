@@ -1,4 +1,4 @@
-# **User-Stoties:**
+# **User-Stories:**
 * A user can search for news keyword topics.
   * The search will return (display) a simultaneous display of related articles from sources tending toward both sides of the political spectrum.
 * A user can login and create an account to store comments and bias-ratings in a _Firebase_ persistant data-model.
