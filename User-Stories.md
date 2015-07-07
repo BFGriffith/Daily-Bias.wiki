@@ -1,4 +1,4 @@
-# **User-Stories:**
+# :suspect:**User-Stories:**
 * A user can search for news keyword topics so that "apples-to-apples" bias-comparisons can be made and the lists of articles will have some semantic coherence, meaning or significance.
   * The search will return (display) a simultaneous display of related articles from sources tending toward both sides of the political spectrum so that a user can compare biases in coverage between sources on opposite sides of the political-spectrum.
   * The user can swipe or tap between both sides of the spectrum on mobile instead of simultaneous side-by side two-column display.
