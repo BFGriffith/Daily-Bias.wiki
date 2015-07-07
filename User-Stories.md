@@ -1,4 +1,3 @@
-# :suspect:**User-Stories:**
 * A user can search for news keyword topics so that "apples-to-apples" bias-comparisons can be made and the lists of articles will have some semantic coherence, meaning or significance.
   * The search will return (display) a simultaneous display of related articles from sources tending toward both sides of the political spectrum so that a user can compare biases in coverage between sources on opposite sides of the political-spectrum.
   * The user can swipe or tap between both sides of the spectrum on mobile instead of simultaneous side-by side two-column display.
@@ -26,6 +25,6 @@
 
 ---
 
-## :godmode:**Stretch-Goals:**
+## :godmode:**Stretch-Goal—User-Stories:**
 * Articles can be clipped into "simple-text" somehow without leaving the site and saved for later? — so that users can have a more seamless and integrated distraction-free RSS-like reading experience.
 * A user can click to display one or more cool graphs to visualize stored relative-bias ratings so that they can see comparative trends that've been observe over time.
