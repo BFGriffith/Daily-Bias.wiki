@@ -26,6 +26,6 @@
 
 ---
 
-## **Stretch-Goals:**
+## :godmode:**Stretch-Goals:**
 * Articles can be clipped into "simple-text" somehow without leaving the site and saved for later? — so that users can have a more seamless and integrated distraction-free RSS-like reading experience.
 * A user can click to display one or more cool graphs to visualize stored relative-bias ratings so that they can see comparative trends that've been observe over time.
