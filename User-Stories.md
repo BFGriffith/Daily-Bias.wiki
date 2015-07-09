@@ -1,11 +1,11 @@
 ## [news-search functionality](https://github.com/Epicurean306/Spin-ZoneNews/issues/2)
-* A user can search for news keyword topics so that "apples-to-apples" bias-comparisons can be made and the lists of articles by sources on both sides of the political spectrum can be juxtaposed.
-  * The search will return (display) a parallel display of related articles from sources tending toward both sides of the political spectrum so that a user can compare biases in coverage between sources on opposite sides of the political-spectrum.
-  * The user can swipe or tap between both sides of the spectrum on mobile instead of simultaneous side-by side two-column display.
+* Any reader can search for news keyword topics so that "apples-to-apples" bias-comparisons can be made and lists of topical articles by sources on both sides of the political spectrum can be juxtaposed.
+  * The search will return (display) a parallel display of related articles from sources tending toward both sides of the political spectrum so that any reader can compare biases in coverage between sources on opposite sides of the political-spectrum.
+  * A reader can swipe or tap between both sides of the spectrum on mobile instead of simultaneous side-by side two-column display on larger viewports.
 
 ***
 ## [user-account functionality](https://github.com/Epicurean306/Spin-ZoneNews/issues/3)
-* A "guest" can create an account in order to become a "user" (with privileges to be able select favorite-articles, create comments, and store bias-ratings in a _Firebase_ persistent data-model).
+* A "guest" reader can create an account in order to become a "user" (with privileges to be able select favorite-articles, create comments, and store bias-ratings in a _Firebase_ persistent data-model).
 
   * A user can login in order to be allowed to be able designate&save favorite-articles, create comments, and store bias-ratings in a _Firebase_ persistent data-model.
 
@@ -37,6 +37,8 @@
 ---
 
 # :godmode:**stretch-goal—User-Stories:**
+* User comments can (optionally) be inline replies to other comments instead of a simple series of consecutive comments/notes.
+
 * Articles can be clipped into distraction-free "simple-text" somehow without leaving the site and saved for later? — so that users can have a more seamless and integrated self-contained RSS-like reading experience.
 
 * A user can click to display one or more cool graphs to visualize stored aggregate relative-bias ratings so that they can see comparative trends that've been observed over time.
